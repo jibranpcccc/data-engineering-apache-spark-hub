@@ -1,5 +1,24 @@
 [
   {
+    "id": "data-engineering-apache-spark-hub-reddit-14",
+    "title": "r/cloudnative CNCF Landscape",
+    "platform": "Reddit",
+    "category": "Cloud Native Tech",
+    "memberCount": "18,000+ members",
+    "description": "OpenTelemetry metrics, Envoy proxy filters, Jaeger distributed traces, and Prometheus alerting rules.",
+    "joinUrl": "https://www.reddit.com/r/cloudnative/",
+    "tags": [
+      "cncf",
+      "opentelemetry",
+      "cloud",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07"
+  },
+  {
     "id": "data-engineering-apache-spark-hub-reddit-13",
     "title": "r/programming Software Crafts",
     "platform": "Reddit",
@@ -14,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06"
   },
   {
@@ -719,24 +738,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "data-engineering-apache-spark-hub-reddit-14",
-    "title": "r/cloudnative CNCF Landscape",
-    "platform": "Reddit",
-    "category": "Cloud Native Tech",
-    "memberCount": "18,000+ members",
-    "description": "OpenTelemetry metrics, Envoy proxy filters, Jaeger distributed traces, and Prometheus alerting rules.",
-    "joinUrl": "https://www.reddit.com/r/cloudnative/",
-    "tags": [
-      "cncf",
-      "opentelemetry",
-      "cloud",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "data-engineering-apache-spark-hub-reddit-15",
