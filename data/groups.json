@@ -1,5 +1,23 @@
 [
   {
+    "id": "data-engineering-apache-spark-hub-discord-16",
+    "title": "Gophers Global Discord",
+    "platform": "Discord",
+    "category": "Go Engineering",
+    "memberCount": "58,000+ members",
+    "description": "The largest active Discord server for Go engineers, featuring channels for generics, tooling, and concurrency.",
+    "joinUrl": "https://discord.gg/gophers",
+    "tags": [
+      "golang",
+      "gophers",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-09"
+  },
+  {
     "id": "data-engineering-apache-spark-hub-reddit-15",
     "title": "r/aws Cloud Architecture",
     "platform": "Reddit",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-08"
   },
   {
@@ -757,23 +775,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "data-engineering-apache-spark-hub-discord-16",
-    "title": "Gophers Global Discord",
-    "platform": "Discord",
-    "category": "Go Engineering",
-    "memberCount": "58,000+ members",
-    "description": "The largest active Discord server for Go engineers, featuring channels for generics, tooling, and concurrency.",
-    "joinUrl": "https://discord.gg/gophers",
-    "tags": [
-      "golang",
-      "gophers",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "data-engineering-apache-spark-hub-discord-17",
