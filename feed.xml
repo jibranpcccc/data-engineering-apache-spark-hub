@@ -4,10 +4,17 @@
     <title>Data Engineering &amp; Apache Spark Hub</title>
     <link>https://data-engineering-apache-spark-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 06:06:12 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:24:50 GMT</lastBuildDate>
     <atom:link href="https://data-engineering-apache-spark-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                    <item>
+      <title>📅 Today's Fresh Pick: Cloud Native Computing Discord (Discord)</title>
+      <link>https://discord.gg/cncf</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/data-engineering-apache-spark-hub/#data-engineering-apache-spark-hub-discord-22-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 07:24:50 GMT</pubDate>
+      <description>Newly verified community added to Data Engineering &amp; Apache Spark Hub: Official open-source community for CNCF projects including Kubernetes, Envoy, and Helm.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Confluent Kafka Discord (Discord)</title>
       <link>https://discord.gg/confluent</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/data-engineering-apache-spark-hub/#data-engineering-apache-spark-hub-discord-21-2026-12-22</guid>
@@ -173,13 +180,6 @@
       <link>https://dev.to/t/webdev</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/data-engineering-apache-spark-hub/#data-engineering-apache-spark-hub-forum-20261011-1-2026-11-16</guid>
       <pubDate>Mon, 16 Nov 2026 07:23:06 GMT</pubDate>
-      <description>Newly verified community added to Data Engineering &amp; Apache Spark Hub: Global developer blogging and discussion platform sharing tutorials, benchmarks, and project breakdowns.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: DEV Community WebDev Hub (Forum)</title>
-      <link>https://dev.to/t/webdev</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/data-engineering-apache-spark-hub/#data-engineering-apache-spark-hub-forum-20261011-1-2026-11-13</guid>
-      <pubDate>Fri, 13 Nov 2026 06:28:19 GMT</pubDate>
       <description>Newly verified community added to Data Engineering &amp; Apache Spark Hub: Global developer blogging and discussion platform sharing tutorials, benchmarks, and project breakdowns.</description>
     </item>
   </channel>
