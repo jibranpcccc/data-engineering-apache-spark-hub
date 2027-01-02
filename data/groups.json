@@ -1,5 +1,23 @@
 [
   {
+    "id": "data-engineering-apache-spark-hub-telegram-26",
+    "title": "DevOps Weekly Broadcast",
+    "platform": "Telegram",
+    "category": "DevOps News",
+    "memberCount": "55,000+ members",
+    "description": "Curated telemetry, infrastructure-as-code snippets, and site reliability incident summaries.",
+    "joinUrl": "https://t.me/devops",
+    "tags": [
+      "devops",
+      "sre",
+      "telegram"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "data-engineering-apache-spark-hub-telegram-25",
     "title": "Kubernetes Practitioners Telegram",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -937,23 +955,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "data-engineering-apache-spark-hub-telegram-26",
-    "title": "DevOps Weekly Broadcast",
-    "platform": "Telegram",
-    "category": "DevOps News",
-    "memberCount": "55,000+ members",
-    "description": "Curated telemetry, infrastructure-as-code snippets, and site reliability incident summaries.",
-    "joinUrl": "https://t.me/devops",
-    "tags": [
-      "devops",
-      "sre",
-      "telegram"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "data-engineering-apache-spark-hub-forum-27",
